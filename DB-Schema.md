@@ -338,7 +338,6 @@ DirectMessageThreads.id has many DirectMessages.directMessagesThreadId
 |   ---        |     ---        |     ---       |
 | id           | int            | not null, pk, increment    |
 | senderId  | int     | not null  |
-
 | directMessagesThreadId  | int     | not null  |
 | notified  | bool     | not null  |
 | content     | varchar        | nullable       |
