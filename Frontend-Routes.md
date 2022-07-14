@@ -1,6 +1,7 @@
 ## Home Page '/'
 
 This page displays the splash page.
+
 Link
 <br>/login
 <br>/signup
