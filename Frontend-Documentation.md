@@ -1,7 +1,7 @@
 ## Home Page '/'
 
 This page displays the splash page.
-Link:
+Link
 /login
 /signup
 /listings
@@ -10,48 +10,48 @@ Link:
 ## Log-in Modal
 
 This modal displays a log in form and allows user to log in.
-API:
+API
 POST /api/login
 
 ## Sign-up Modal
 
 This modal displays a sign up form and allows user to sign up.
-API:
+API
 POST /api/signup
 
 ## New Listings Page '/listings/new'
 
 This page displays a listing posting form and allows user to post a listing.
-API:
+API
 POST /listings/new
 
 ## All Listings Page '/listings'
 
 This page displays all the Listings.
-Link:
+Link
 /listings/:id
 
-API:
+API
 POST /api/wishlists
 POST /api/wishlistlistings
 
 ## User Listings Page '/users/:userId/listings'
 
 This page displays all the Listings that were posted by the logged in user.
-Link:
+Link
 /listings/:id
 
-API:
+API
 PUT /api/listings/:id
 DELETE /api/listings/:id
 
 
 ## Listing Detail Page '/listings/:id'
-Link:
+Link
 /bookings/new
 /listings/:listingId/images
 
-API:
+API
 PUT /api/listings/:id
 DELETE /api/listings/:id
 POST /api/images
@@ -62,18 +62,18 @@ POST /api/wishlistlistings
 
 
 ## Listing images Page '/listings/:listingId/images'
-Link:
+Link
 /listings/:id
 /listings/:id/images/:imageId
 
-API:
+API
 DELETE /api/image/:imageId
 
 ## Listing Images Detail Page '/listings/:listingId/images/:imageId'
-Link:
+Link
 /listings/:id/images
 
-API:
+API
 PUT /image/:imageId
 DELETE /image/:imageId
 
@@ -81,19 +81,19 @@ DELETE /image/:imageId
 ## User Bookings Page '/bookings'
 This page displays all the bookings that were reserved by the logged in user.
 
-Link:
+Link
 /bookings/:bookingId
 /listings/:listingId
 
-API:
+API
 DELETE /api/bookings/:id
 
 ## User Bookings Detail Page '/bookings/:id'\
 
-Link:
+Link
 /user/bookings
 /listings/listingId
 
-API:
+API
 PUT /api/bookings/:id
 DELETE /api/bookings/:id
