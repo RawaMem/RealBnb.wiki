@@ -160,8 +160,7 @@ Review.id has many Images.reviewId
 | Column Name  | Data Type      | Details       |
 |   ---        |     ---        |     ---       |
 | id           | int            | not null, pk, increment    |
-| listingId           | int            |  nullable   |
-| reviewId           | int            |  nullable   |
+| listingId           | int            |  not null   |
 | userId  | int     | not null  |
 | url  | varchar     | not null  |
 | description     | varchar        | not null       |
@@ -173,30 +172,6 @@ Images.reviewId belongs to Review.id
 Images.userId belongs to Users.id
 Images.id has many Listings.previewImageId
 
-
-
-
-<!-- ## `ListingImages`
-
-| Column Name  | Data Type      | Details       |
-|   ---        |     ---        |     ---       |
-| id           | int            | not null, pk, increment    |
-| imageId  | int     | not null  |
-| listingId     | int        | not null       |
-| createdAt    | datetime       | not null       |
-| updatedAt    | datetime       | not null       | -->
-
-
-
-<!-- ## `ReviewImages`
-
-| Column Name  | Data Type      | Details       |
-|   ---        |     ---        |     ---       |
-| id           | int            | not null, pk, increment    |
-| imageId  | int     | not null  |
-| reviewId     | int        | not null       |
-| createdAt    | datetime       | not null       |
-| updatedAt    | datetime       | not null       | -->
 
 
 ## `Bookings`
@@ -281,36 +256,6 @@ WishLists belongs to many Listing through WishlistListings
 | listingId     | int        | not null       |
 | createdAt    | datetime       | not null       |
 | updatedAt    | datetime       | not null       |
-
-## `ChatSessions`
-
-| Column Name  | Data Type      | Details       |
-|   ---        |     ---        |     ---       |
-| id           | int            | not null, pk, increment    |
-| guestId     | int        | nullable       |
-| listingId     | int        | nullable       |
-| createdAt    | datetime       | not null       |
-| updatedAt    | datetime       | not null       |
-
-ChatSessions.guestId belongs to Users.id
-ChatSessions.listingId belongs to Listings.id
-(we might not need hostId because the associated listing has the hostId/ ownerId)
-
-
-## `SessionMessages`
-
-| Column Name  | Data Type      | Details       |
-|   ---        |     ---        |     ---       |
-| id           | int            | not null, pk, increment    |
-| senderId  | int     | not null  |
-| chatSessionId  | int     | not null  |
-| notified  | bool     | not null  |
-| content     | varchar        | nullable       |
-| createdAt    | datetime       | not null       |
-| updatedAt    | datetime       | not null       |
-
-SessionMessages.senderId belongs to Users.id
-SessionMessages.chatSessionId belongs to ChatSessions.id
 
 
 
