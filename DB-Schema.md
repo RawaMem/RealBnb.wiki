@@ -258,7 +258,6 @@ SearchHistories.userId belongs to Users.id
 | id           | int            | not null, pk, increment    |
 | userId  | int     | not null  |
 | name     | varchar        | not null       |
-| destination     | varchar        | nullable       |
 | checkIn     | datetime        | nullable       |
 | checkOut     | datetime        | nullable       |
 | adultGuests     | int        | nullable       |
