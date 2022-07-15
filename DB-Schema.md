@@ -9,6 +9,10 @@
 | email        | varchar        | not null, unique       |
 | profileImg        | varchar        | not null       |
 | host        | bool        | not null, default: false       |
+| superhost        | bool        | not null, default: false       |
+| identityVerfied        | bool        | not null, default: false       |
+| aboutMe        | string        | not null, default: false       |
+| duringStay        | string        | not null, default: false       |
 | hashedpassword  | varchar     | not null  |
 | createdAt    | datetime       | not null       |
 | updatedAt    | datetime       | not null       |
